@@ -1,0 +1,30 @@
+(base) hithancrispin@Hithans-MacBook-Air frontend % npm start
+
+> frontend-sistema@0.1.0 start
+> PORT=3033 react-scripts start
+
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module '../scripts/start'
+Require stack:
+- /Users/hithancrispin/Agenda/frontend/node_modules/.bin/react-scripts
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function.resolve (node:internal/modules/helpers:146:19)
+    at Object.<anonymous> (/Users/hithancrispin/Agenda/frontend/node_modules/.bin/react-scripts:31:23)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/hithancrispin/Agenda/frontend/node_modules/.bin/react-scripts'
+  ]
+}
+
+Node.js v22.14.0
+(base) hithancrispin@Hithans-MacBook-Air frontend % 
